@@ -1,7 +1,7 @@
 {
   "name": "team-genesis",
-  "version": "1.0.0",
-  "description": "Generate enterprise-grade Agent Team prompts with governance architecture, anti-drift boundaries, approval gates, interface contracts, and agent persistence. Creates reusable multi-agent teams that save their roles, prompts, goals, and work to TEAM_AGENTS.json.",
+  "version": "2.2.0",
+  "description": "Three composable skills for agent-team coordination with state-update enforcement. /team-genesis writes a multi-team governance layout, dated decision log with Critic + domain-reviewer approval (v2.2), auto/manual/agent snapshots, and installs prompt-based hooks into .claude/settings.json that enforce the 'update your row after every task' rule via Claude Code Stop + PostToolUse events. /teamify routes tasks via scope globs or tags, emits ready-to-paste team prompts with decision-writing boilerplate and domain-reviewer awareness. /triage classifies tasks, surfaces related accepted decisions, and flags domain reviewers for tagged work. User-configurable warn/block enforcement modes, agent-initiated snapshots for risky work, rebuild-index utility, v1 -> v2 migration preserving existing state. All user input via AskUserQuestion.",
   "author": {
     "name": "AFQ5"
   },
@@ -12,7 +12,15 @@
     "multi-agent",
     "governance",
     "team-genesis",
-    "agent-persistence",
-    "prompt-engineering"
+    "teamify",
+    "triage",
+    "multi-team",
+    "decision-log",
+    "state-snapshots",
+    "hooks",
+    "state-enforcement",
+    "domain-reviewers",
+    "prompt-engineering",
+    "agent-coordination"
   ]
 }

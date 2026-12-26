@@ -4,14 +4,14 @@
     "name": "AFQ5"
   },
   "metadata": {
-    "description": "Generate enterprise-grade Agent Team prompts with governance architecture and team persistence",
-    "version": "1.0.0"
+    "description": "Three composable skills for agent-team coordination with state-update enforcement. v2.2 adds: prompt-based hooks (Stop + PostToolUse) for state-freshness enforcement, domain-specific decision approvers (e.g., security decisions require both Critic and Auditor), agent-initiated snapshots for risky-work checkpoints, and a rebuild-index utility.",
+    "version": "2.2.0"
   },
   "plugins": [
     {
       "name": "team-genesis",
       "source": "./",
-      "description": "Generate enterprise-grade Agent Team prompts with governance architecture, anti-drift boundaries, approval gates, interface contracts, and agent persistence."
+      "description": "Multi-team agent-team governance plugin. v2.2 ships: (1) prompt-based Claude Code hooks that enforce the 'update agent-state.md after every task' rule via Stop and PostToolUse events with user-configurable warn/block modes; (2) domain-specific decision approvers — a team's `reviewers:` map routes tagged decisions to specialist members (e.g., security → Auditor) who must approve alongside the Critic; (3) agent-initiated snapshots so agents can checkpoint before risky work; (4) /team-genesis rebuild-index for recovering from manual drift. Builds on v2.1's decision log and state snapshots, v2.0's multi-team governance, and v1 → v2 migration. All settings.json writes go through AskUserQuestion with full before/after diff preview — no surprise config changes."
     }
   ]
 }
